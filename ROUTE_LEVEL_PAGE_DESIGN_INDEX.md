@@ -1,0 +1,55 @@
+# Route-level Page Design Files
+
+These files provide one Google Stitch prompt per frontend route. Use the master `DESIGN.md` first, then paste/import the specific route file when generating a page.
+
+- `pages_by_route/01_home.design.md`
+- `pages_by_route/02_properties.design.md`
+- `pages_by_route/03_properties_by_id.design.md`
+- `pages_by_route/04_compare.design.md`
+- `pages_by_route/05_recommendations.design.md`
+- `pages_by_route/06_plot_on_demand.design.md`
+- `pages_by_route/07_plots.design.md`
+- `pages_by_route/08_land_for_sale_in_city.design.md`
+- `pages_by_route/09_plots_for_sale_in_city.design.md`
+- `pages_by_route/10_buy.design.md`
+- `pages_by_route/11_rent.design.md`
+- `pages_by_route/12_commercial.design.md`
+- `pages_by_route/13_pg_hostel.design.md`
+- `pages_by_route/14_plot_land.design.md`
+- `pages_by_route/15_agents.design.md`
+- `pages_by_route/16_agents_by_id.design.md`
+- `pages_by_route/17_offices.design.md`
+- `pages_by_route/18_offices_by_id.design.md`
+- `pages_by_route/19_login.design.md`
+- `pages_by_route/20_forgot_password.design.md`
+- `pages_by_route/21_register.design.md`
+- `pages_by_route/22_about.design.md`
+- `pages_by_route/23_contact.design.md`
+- `pages_by_route/24_privacy.design.md`
+- `pages_by_route/25_terms.design.md`
+- `pages_by_route/26_faq.design.md`
+- `pages_by_route/27_blog.design.md`
+- `pages_by_route/28_blog_by_slug.design.md`
+- `pages_by_route/29_emi_calculator.design.md`
+- `pages_by_route/30_dashboard.design.md`
+- `pages_by_route/31_dashboard_properties.design.md`
+- `pages_by_route/32_dashboard_properties_new.design.md`
+- `pages_by_route/33_dashboard_property_new.design.md`
+- `pages_by_route/34_dashboard_appointments.design.md`
+- `pages_by_route/35_dashboard_saved.design.md`
+- `pages_by_route/36_dashboard_plot_demands.design.md`
+- `pages_by_route/37_dashboard_admin_approvals.design.md`
+- `pages_by_route/38_dashboard_office_verification.design.md`
+- `pages_by_route/39_dashboard_office_site_visits.design.md`
+- `pages_by_route/40_dashboard_agent_visits.design.md`
+- `pages_by_route/41_dashboard_office_crm_leads.design.md`
+- `pages_by_route/42_dashboard_admin_lead_assignments.design.md`
+- `pages_by_route/43_dashboard_security_mfa.design.md`
+- `pages_by_route/44_dashboard_admin_analytics.design.md`
+- `pages_by_route/45_dashboard_admin_users.design.md`
+- `pages_by_route/46_dashboard_admin_system.design.md`
+- `pages_by_route/47_dashboard_trending.design.md`
+- `pages_by_route/48_dashboard_leads.design.md`
+- `pages_by_route/49_dashboard_notifications.design.md`
+- `pages_by_route/50_dashboard_admin_audit_logs.design.md`
+- `pages_by_route/51_dashboard_admin_blog.design.md`
